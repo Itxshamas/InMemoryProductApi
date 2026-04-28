@@ -1,0 +1,6 @@
+@InMemoryProductApi_HostAddress = http://localhost:5267
+
+GET {{InMemoryProductApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
